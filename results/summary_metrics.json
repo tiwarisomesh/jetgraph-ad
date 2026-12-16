@@ -1,0 +1,20 @@
+{
+ "auc":{
+  "GNN (EdgeConv, k=8)":0.7916474831,
+  "GBDT on pixel count + energies":0.7110553176,
+  "AE latent + logistic regression":0.6835521894,
+  "AE reconstruction error":0.5249342669
+ },
+ "rej@tpr0.5":{
+  "GNN (EdgeConv, k=8)":8.3927710843,
+  "GBDT on pixel count + energies":4.7195121951,
+  "AE latent + logistic regression":4.0784543326,
+  "AE reconstruction error":2.1741573034
+ },
+ "rej@tpr0.8":{
+  "GNN (EdgeConv, k=8)":2.7490134175,
+  "GBDT on pixel count + energies":1.9328523862,
+  "AE latent + logistic regression":1.7542180811,
+  "AE reconstruction error":1.2266244057
+ }
+}
